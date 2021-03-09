@@ -7,3 +7,4 @@
             <enum name="lg_circle" value="4" />
             <enum name="sm_pill_no_width" value="5" />
     </attr>`
+  
