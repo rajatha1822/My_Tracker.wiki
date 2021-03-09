@@ -1,7 +1,7 @@
 Hi I am a sidebar!
 
 - [[Instalation]]
- - [[Instalation#contribute]]
+  - [[Instalation#contribute]]
 =[link to rep] (https://google.com)
 
   
