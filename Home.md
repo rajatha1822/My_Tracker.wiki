@@ -1,4 +1,4 @@
-* ButtonType : An enum representing the type of button
+*  Button type : An enum representing the type of button
   ```
   <attr name="type" format="enum">
             <enum name="sm_pill" value="0" />
